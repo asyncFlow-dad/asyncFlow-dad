@@ -2,7 +2,8 @@
 
 Developer since 2019, shipping nonstop. Java, Go, Python, JavaScript — no language boundaries, just the next challenge.
 
-- 🛠️ **Building now:** ad-tech automation platforms, AI agents, production web services
+- 📈 **Ad engineering:** ad-platform integrations, bidding & budget optimization, attribution, conversion tracking
+- 🛠️ **Also building:** AI agents, production web services
 - 🌐 **Web:** Next.js · React · React Native · NestJS · Node.js · headless CMS (Sanity)
 - ⚙️ **Backend & data:** Java/Spring · Go · Rust · Python · PostgreSQL · Redis · Kafka
 - 🤖 **AI:** LLM apps, MCP tool servers, MLOps pipelines, NLP
